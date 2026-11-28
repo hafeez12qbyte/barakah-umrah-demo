@@ -1,0 +1,5 @@
+# Barakah Umrah & Travels — all search and AI crawlers are welcome.
+User-agent: *
+Allow: /
+
+Sitemap: https://hafeez12qbyte.github.io/barakah-umrah-demo/sitemap.xml
